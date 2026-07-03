@@ -1,0 +1,6 @@
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2012\Projects\BookTask7\BookTask7\bin\Debug\BookTask7.exe.config
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2012\Projects\BookTask7\BookTask7\obj\Debug\BookTask7.csprojResolveAssemblyReference.cache
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2012\Projects\BookTask7\BookTask7\bin\Debug\BookTask7.exe
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2012\Projects\BookTask7\BookTask7\bin\Debug\BookTask7.pdb
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2012\Projects\BookTask7\BookTask7\obj\Debug\BookTask7.exe
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2012\Projects\BookTask7\BookTask7\obj\Debug\BookTask7.pdb
